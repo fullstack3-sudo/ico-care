@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+/* ── ICOCERT light-mode tokens ───────────────────────── */
+:root {
+  --bg-main:   #F5F9EF;
+  --bg-card:   #FFFFFF;
+  --bg-inner:  #EEF4E7;
+  --bg-detail: #E6EDE0;
+
+  --gauge-track:      #DDE5D0;
+  --gauge-tick:       #B8C8A0;
+  --gauge-text:       #1A2514;
+  --gauge-text-muted: #6E7D60;
+
+  --chart-grid: #E0E8D4;
+}
+
+/* ── Base ─────────────────────────────────────────────── */
+body {
+  background-color: var(--bg-main);
+  color: #1A2514;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-inner); }
+::-webkit-scrollbar-thumb { background: #B8C8A0; border-radius: 3px; }
